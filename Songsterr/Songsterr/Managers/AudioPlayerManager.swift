@@ -15,7 +15,7 @@ class AudioPlayerManager {
         stop()
         do {
             player = try AVAudioPlayer(contentsOf: url)
-            player?.numberOfLoops = -1 // -1 = бесконечно
+            player?.numberOfLoops = -1
             player?.prepareToPlay()
             player?.play()
         } catch {

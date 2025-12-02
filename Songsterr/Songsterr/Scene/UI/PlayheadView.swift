@@ -8,7 +8,14 @@
 import UIKit
 
 final class PlayheadView: UIView {
-    private let barView = UIView()
+    private let barView: UIImageView = {
+        let imageView = UIImageView()
+        imageView.contentMode = .scaleAspectFill
+        imageView.clipsToBounds = true
+        imageView.image = UIImage(resource: ImageResource.cursor)
+        return imageView
+    }()
+
     private var isAnimating = false
     private var speed: CGFloat = 100
 
@@ -24,7 +31,7 @@ final class PlayheadView: UIView {
     override func layoutSubviews() {
         super.layoutSubviews()
         let barWidth: CGFloat = 8
-        let barHeight = bounds.height
+        let barHeight = bounds.height - 20
         barView.frame = CGRect(x: 0, y: 0, width: barWidth, height: barHeight)
     }
 
