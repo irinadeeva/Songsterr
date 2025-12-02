@@ -6,30 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEA8BAF42EDF0FF70067DB06 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BAEB2EDF0FF70067DB06 /* AppDelegate.swift */; };
+		BEA8BAF52EDF0FF70067DB06 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BAF12EDF0FF70067DB06 /* SceneDelegate.swift */; };
+		BEA8BAF62EDF0FF70067DB06 /* AccordsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BAF22EDF0FF70067DB06 /* AccordsViewController.swift */; };
+		BEA8BAF72EDF0FF70067DB06 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BEA8BAE92EDF0FF70067DB06 /* Assets.xcassets */; };
+		BEA8BAF92EDF0FF70067DB06 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BEA8BAEE2EDF0FF70067DB06 /* LaunchScreen.storyboard */; };
+		BEA8BAFA2EDF0FF70067DB06 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BEA8BAF02EDF0FF70067DB06 /* Main.storyboard */; };
+		BEA8BAFE2EDF102A0067DB06 /* AccordCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BAFD2EDF102A0067DB06 /* AccordCell.swift */; };
+		BEA8BB052EDF1DD30067DB06 /* AudioPlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BB042EDF1DD30067DB06 /* AudioPlayerManager.swift */; };
+		BEA8BB0F2EDF20B80067DB06 /* Audio.bundle in Resources */ = {isa = PBXBuildFile; fileRef = BEA8BB0E2EDF20B80067DB06 /* Audio.bundle */; };
+		BEA8BB122EDF21900067DB06 /* AudioTrackProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BB112EDF21900067DB06 /* AudioTrackProvider.swift */; };
+		BEA8BB142EDF28A10067DB06 /* PlayheadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA8BB132EDF28A10067DB06 /* PlayheadView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BEA8BAD02EDF0DA80067DB06 /* Songsterr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Songsterr.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEA8BAE92EDF0FF70067DB06 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BEA8BAEB2EDF0FF70067DB06 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BEA8BAEC2EDF0FF70067DB06 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BEA8BAED2EDF0FF70067DB06 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		BEA8BAEF2EDF0FF70067DB06 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		BEA8BAF12EDF0FF70067DB06 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		BEA8BAF22EDF0FF70067DB06 /* AccordsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccordsViewController.swift; sourceTree = "<group>"; };
+		BEA8BAFD2EDF102A0067DB06 /* AccordCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccordCell.swift; sourceTree = "<group>"; };
+		BEA8BB042EDF1DD30067DB06 /* AudioPlayerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerManager.swift; sourceTree = "<group>"; };
+		BEA8BB0E2EDF20B80067DB06 /* Audio.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Audio.bundle; sourceTree = "<group>"; };
+		BEA8BB112EDF21900067DB06 /* AudioTrackProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioTrackProvider.swift; sourceTree = "<group>"; };
+		BEA8BB132EDF28A10067DB06 /* PlayheadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayheadView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		BEA8BAE22EDF0DAA0067DB06 /* Exceptions for "Songsterr" folder in "Songsterr" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = BEA8BACF2EDF0DA80067DB06 /* Songsterr */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		BEA8BAD22EDF0DA80067DB06 /* Songsterr */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				BEA8BAE22EDF0DAA0067DB06 /* Exceptions for "Songsterr" folder in "Songsterr" target */,
-			);
-			path = Songsterr;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		BEA8BACD2EDF0DA80067DB06 /* Frameworks */ = {
@@ -45,7 +50,7 @@
 		BEA8BAC72EDF0DA80067DB06 = {
 			isa = PBXGroup;
 			children = (
-				BEA8BAD22EDF0DA80067DB06 /* Songsterr */,
+				BEA8BAF32EDF0FF70067DB06 /* Songsterr */,
 				BEA8BAD12EDF0DA80067DB06 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +61,65 @@
 				BEA8BAD02EDF0DA80067DB06 /* Songsterr.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		BEA8BAEA2EDF0FF70067DB06 /* Resource */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BAE92EDF0FF70067DB06 /* Assets.xcassets */,
+				BEA8BB0E2EDF20B80067DB06 /* Audio.bundle */,
+			);
+			path = Resource;
+			sourceTree = "<group>";
+		};
+		BEA8BAF32EDF0FF70067DB06 /* Songsterr */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BB102EDF21820067DB06 /* Providers */,
+				BEA8BB032EDF1DC20067DB06 /* Managers */,
+				BEA8BAFB2EDF0FFA0067DB06 /* Scene */,
+				BEA8BAEA2EDF0FF70067DB06 /* Resource */,
+				BEA8BAEB2EDF0FF70067DB06 /* AppDelegate.swift */,
+				BEA8BAEC2EDF0FF70067DB06 /* Info.plist */,
+				BEA8BAEE2EDF0FF70067DB06 /* LaunchScreen.storyboard */,
+				BEA8BAF02EDF0FF70067DB06 /* Main.storyboard */,
+				BEA8BAF12EDF0FF70067DB06 /* SceneDelegate.swift */,
+			);
+			path = Songsterr;
+			sourceTree = "<group>";
+		};
+		BEA8BAFB2EDF0FFA0067DB06 /* Scene */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BAFC2EDF100A0067DB06 /* UI */,
+				BEA8BAF22EDF0FF70067DB06 /* AccordsViewController.swift */,
+			);
+			path = Scene;
+			sourceTree = "<group>";
+		};
+		BEA8BAFC2EDF100A0067DB06 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BAFD2EDF102A0067DB06 /* AccordCell.swift */,
+				BEA8BB132EDF28A10067DB06 /* PlayheadView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		BEA8BB032EDF1DC20067DB06 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BB042EDF1DD30067DB06 /* AudioPlayerManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		BEA8BB102EDF21820067DB06 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				BEA8BB112EDF21900067DB06 /* AudioTrackProvider.swift */,
+			);
+			path = Providers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +136,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				BEA8BAD22EDF0DA80067DB06 /* Songsterr */,
 			);
 			name = Songsterr;
 			packageProductDependencies = (
@@ -122,6 +183,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEA8BAF72EDF0FF70067DB06 /* Assets.xcassets in Resources */,
+				BEA8BAF92EDF0FF70067DB06 /* LaunchScreen.storyboard in Resources */,
+				BEA8BAFA2EDF0FF70067DB06 /* Main.storyboard in Resources */,
+				BEA8BB0F2EDF20B80067DB06 /* Audio.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +197,36 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEA8BAF42EDF0FF70067DB06 /* AppDelegate.swift in Sources */,
+				BEA8BB052EDF1DD30067DB06 /* AudioPlayerManager.swift in Sources */,
+				BEA8BAF52EDF0FF70067DB06 /* SceneDelegate.swift in Sources */,
+				BEA8BB122EDF21900067DB06 /* AudioTrackProvider.swift in Sources */,
+				BEA8BAF62EDF0FF70067DB06 /* AccordsViewController.swift in Sources */,
+				BEA8BAFE2EDF102A0067DB06 /* AccordCell.swift in Sources */,
+				BEA8BB142EDF28A10067DB06 /* PlayheadView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		BEA8BAEE2EDF0FF70067DB06 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BEA8BAED2EDF0FF70067DB06 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		BEA8BAF02EDF0FF70067DB06 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BEA8BAEF2EDF0FF70067DB06 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		BEA8BAE42EDF0DAA0067DB06 /* Debug */ = {
@@ -145,6 +236,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NJ87M3Q97R;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Songsterr/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -152,6 +244,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -176,6 +269,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NJ87M3Q97R;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Songsterr/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -183,6 +277,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
